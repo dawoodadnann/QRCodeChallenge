@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html, #root {
+  height: 100%;
+  background-color: hsl(212, 45%, 89%);
+  font-family: 'Outfit', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dabba {
+  background-color: hsl(0, 0%, 100%);
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  max-width: 320px;
+  width: 100%;
+  gap: 16px;
+}
+
+.dabba img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.dabba h1 {
+  color: hsl(218, 44%, 22%);
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.dabba p {
+  color: hsl(216, 15%, 48%);
+  font-size: 15px;
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Mobile First - Base styles */
+@media (max-width: 375px) {
+  .dabba {
+    max-width: 90vw;
+    padding: 16px;
+    gap: 16px;
+  }
+
+  .dabba h1 {
+    font-size: 20px;
+  }
+
+  .dabba p {
+    font-size: 14px;
+  }
+}
+
+/* Tablet screens */
+@media (min-width: 376px) and (max-width: 768px) {
+  .dabba {
+    max-width: 320px;
+    padding: 20px;
+  }
+}
+
+/* Desktop screens */
+@media (min-width: 769px) and (max-width: 1440px) {
+  .dabba {
+    max-width: 320px;
+    padding: 24px;
+  }
+}
+
+/* Large screens */
+@media (min-width: 1441px) {
+  .dabba {
+    max-width: 320px;
+    padding: 24px;
+  }
+}
+
+/* WCAG compliance - Ensure responsive on all sizes 320px to large screens */
+@media (max-width: 320px) {
+  .dabba {
+    max-width: 95vw;
+    padding: 16px;
+    gap: 14px;
+  }
+
+  .dabba h1 {
+    font-size: 18px;
+  }
+
+  .dabba p {
+    font-size: 13px;
+  }
+}
